@@ -1,0 +1,40 @@
+# 처음에 바꿀 곳: title, params.author, params.homeInfoParams
+baseURL: "https://example.github.io/"   # GitHub 배포 시 실제 주소로 자동 교체됩니다
+locale: ko-KR
+defaultContentLanguage: ko
+title: "네트워크 구축 노트"
+theme: PaperMod
+timeZone: Asia/Seoul
+hasCJKLanguage: true
+enableRobotsTXT: true
+pagination:
+  pagerSize: 10
+taxonomies:
+  tag: tags        # 기술: VPN, VLAN, 무선 ...
+  vendor: vendors  # 장비 제조사
+  year: years      # 작업 연도
+outputs:
+  home: [HTML, RSS, JSON]   # JSON은 검색에 필요합니다
+params:
+  env: production
+  author: "작성자"
+  description: "네트워크 구축 사례와 설정 노트"
+  mainSections: [projects, notes]
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowCodeCopyButtons: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowToc: true
+  TocOpen: true
+  homeInfoParams:
+    Title: "네트워크 구축 노트"
+    Content: "현장에서 진행한 네트워크 구축 사례와 장비 설정을 정리합니다. 고객사 정보와 주소는 모두 예시 값으로 바꿨습니다."
+menu:
+  main:
+    - {name: 구축 사례, url: projects/, weight: 1}
+    - {name: 기술 노트, url: notes/, weight: 2}
+    - {name: 연도, url: years/, weight: 3}
+    - {name: 장비, url: vendors/, weight: 4}
+    - {name: 기술, url: tags/, weight: 5}
+    - {name: 검색, url: search/, weight: 6}

@@ -1,0 +1,8 @@
+.privacy-words
+/public/
+/resources/
+.hugo_build.lock
+/_원본/
+.DS_Store
+Thumbs.db
+~$*
